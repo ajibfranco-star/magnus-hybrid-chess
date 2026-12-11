@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#111827">
+  <title>Magnus Hybrid Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div><h1>MAGNUS HYBRID CHESS</h1><p>Lawan catur bergaya manusia, ditenagai Stockfish</p></div>
+      <span class="pill">HYBRID ENGINE</span>
+    </header>
+    <section class="settings">
+      <label>Warna kamu
+        <select id="color">
+          <option value="w">Putih</option>
+          <option value="b">Hitam</option>
+        </select>
+      </label>
+      <label>Kekuatan engine
+        <select id="level">
+          <option value="5">Mudah</option>
+          <option value="10">Menengah</option>
+          <option value="15">Sulit</option>
+          <option value="20" selected>Magnus — maksimal</option>
+        </select>
+      </label>
+    </section>
+    <div class="status" id="status">Memuat papan catur…</div>
+    <section id="board" class="board" aria-label="Papan catur 8 kali 8"></section>
+    <section class="controls">
+      <button id="new">Game baru</button>
+      <button id="undo" class="secondary">Batalkan</button>
+      <button id="flip" class="secondary">Putar papan</button>
+    </section>
+    <section class="analysis">
+      <div class="analysis-head"><b>Analisis engine</b><span id="eval">—</span></div>
+      <div id="hint">Pilih bidak lalu pilih kotak tujuan.</div>
+      <small>Stockfish • Mode maksimal memakai kekuatan engine penuh; mode natural memilih di antara beberapa langkah yang hampir sama kuat.</small>
+    </section>
+    <footer>Magnus Hybrid meniru sebagian karakter permainan manusia melalui variasi langkah strategis. Ini bukan replika pikiran atau gaya pribadi Magnus Carlsen.</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chess.js@1.0.0/dist/chess.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

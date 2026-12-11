@@ -1,0 +1,8 @@
+{
+  "appId": "com.franco.magnushybridschess",
+  "appName": "Magnus Hybrid Chess",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
